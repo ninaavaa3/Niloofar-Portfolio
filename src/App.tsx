@@ -308,7 +308,11 @@ export default function App() {
         </a>
       </header>
       <main id="main">
-        <section className="hero personal-hero wrap" id="home" aria-labelledby="hero-title">
+        <section
+          className="hero personal-hero wrap"
+          id="home"
+          aria-labelledby="hero-title"
+        >
           <div className="hero-main">
             <div className="hero-copy">
               <p className="hero-greeting">Hello, I’m</p>
